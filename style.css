@@ -3,3 +3,8 @@ body{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+article img{
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+}
