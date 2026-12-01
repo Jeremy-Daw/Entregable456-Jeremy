@@ -8,3 +8,13 @@ article img{
     height: 150px;
     object-fit: cover;
 }
+
+aside{
+    float: left;
+    width: 40%;
+}
+
+.page{
+    display: table;
+    width: 100%;
+}
