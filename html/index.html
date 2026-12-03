@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TrashFood</title>
+        <link rel="stylesheet" href="/css/style.css">
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <strong>TrashFood</strong>
+            </div>
+            <div class="headerS">
+                <button type="button" id="btnOpciones"> Opciones</button>
+                <button type="button" id="btnMenu>"> Menu </button>
+            </div>
+        </header>
+        
+         <!----main--->
+        <main class="mainContenedor">
+
+            <section class="cartaSec">
+                <h1>Tu menu</h1>
+                <p>Selecciona tu menu</p>
+
+                <div id="cartaContenedor">
+
+                </div>
+            </section>
+
+            <!----Plato principales n1/ Menus--->
+
+            <aside class="panelMenu" aria-label="Panel mi menu">
+                <div class="panelHeader">
+                    <h2>Menu</h2>
+                    <span id="contPlatos">0/3</span>
+                </div>
+                <p>Texto Seleccion</p>
+
+                <!----Platos--->
+
+                <div class="contEspacios">
+                    <div class="espacios" id="espacioPrincipal">
+                        <h3>Plato Principal</h3>
+                        <div class="contEspacio">Todavía no has elegido un
+                            plato principal</div>
+                    </div>
+
+                    <div class="espacios" id="EspacioPostre">
+                        <h3>Postre</h3>
+                        <div class="contEspacio">Todavía no has elegido un
+                            postre</div>
+                    </div>
+
+                    <div class="espacios" id="EspacioBebida">
+                        <h3>Bebida</h3>
+                        <div class="contEspacio">Todavía no has elegido una
+                            bebida</div>
+                    </div>
+                </div>
+        
+                <div id="mensajeAviso" class="mensaje"></div>
+
+                <button type="button" id="btnMenu" class="btnPrincipal">Guardar
+                    el Menu</button>
+            </aside>
+
+        </main>
+        <script type="module" src="/js/script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,49 @@
+
+body{
+    background-color: #f4f4f4;
+    color: #0000;
+    
+}
+
+header{
+    background-color: #0000;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid gray;
+}
+
+.headerS{
+    display: flex;
+}
+
+
+mainContenedor{
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1201px;
+    margin: 0 auto;
+}
+
+
+
+.logo{
+    display: flex;
+    align-items: center;
+
+
+}
+
+
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
