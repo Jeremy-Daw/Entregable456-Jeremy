@@ -1,7 +1,7 @@
 
 body{
     background-color: #f4f4f4;
-    color: #0000;
+    color: black;
     
 }
 
@@ -18,6 +18,98 @@ header{
     display: flex;
 }
 
+.cartaSec{
+    flex: 2;
+
+}
+
+.panelMenu{
+    flex: 1;
+    background-color: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    border: 1px solid gray;
+    height: fit-content;
+}
+
+.tarjetas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+dish-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 0.5rem;
+}
+
+
+dish-card.selected{
+    border-color: green;
+    background-color: white;
+}
+
+.espacios{
+    border: 1px dashed grey;
+    padding: 0.8rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    background: white;
+
+}
+
+.contEspacios{
+    font-size: 0.9rem;
+    color: grey;
+    margin-top: 0.3rem;
+
+}
+
+
+.contEspacios img{
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-right: 0.5rem;
+
+}
+
+button{
+    cursor: pointer;
+    border: 1px solid grey;
+    background-color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+
+}
+
+
+button:hover{
+    background: white;
+
+
+}
+
+btnPrincipal:hover{
+    background: red;
+}
+
+.mensaje{
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    text-align: center;
+
+}
+
 
 mainContenedor{
     display: flex;
@@ -26,6 +118,20 @@ mainContenedor{
     max-width: 1201px;
     margin: 0 auto;
 }
+
+
+.mensaje.error{
+    background-color: white;
+    color: red;
+    
+}
+
+.mensaje.suscess{
+    background-color: white;
+    color: green;
+}
+
+
 
 
 
